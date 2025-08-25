@@ -1,0 +1,152 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>B.Tech Semester I Timetable — Section C (Anand Mohan Kumar)</title>
+<style>
+  :root{
+    --ink:#0f172a; /* slate-900 */
+    --muted:#475569; /* slate-600 */
+    --accent:#93c5fd; /* sky-300 */
+    --head:#1e293b; /* slate-800 */
+    --bg:#f8fafc; /* slate-50 */
+    --row1:#ffecec; /* soft red */
+    --row2:#eaf7ec; /* soft green */
+    --row3:#eceafa; /* soft purple */
+    --row4:#fffad1; /* soft yellow */
+    --row5:#e7f3fe; /* soft blue */
+  }
+  html,body{margin:0;background:var(--bg);color:var(--ink);font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, Ubuntu, Cantarell, Helvetica Neue, Arial, "Apple Color Emoji","Segoe UI Emoji";}
+  .wrap{max-width:1200px;margin:24px auto;padding:24px;border-radius:16px;background:white;box-shadow:0 10px 30px rgba(2,6,23,.08)}
+  h1{margin:0 0 6px;font-size:28px;letter-spacing:.2px}
+  h2{margin:0 0 18px;font-weight:500;color:var(--muted);font-size:16px}
+  .toolbar{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0 18px}
+  button{appearance:none;border:0;background:#2563eb;color:white;padding:10px 14px;border-radius:12px;font-weight:600;cursor:pointer;box-shadow:0 6px 16px rgba(37,99,235,.25)}
+  button.secondary{background:#0ea5e9}
+  button:active{transform:translateY(1px)}
+  .note{font-size:13px;color:var(--muted);margin-top:10px}
+  table{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;overflow:hidden;border-radius:14px}
+  thead th{position:sticky;top:0;background:linear-gradient(180deg,#60a5fa,#3b82f6);color:white;padding:12px 10px;font-size:13px;text-align:center}
+  tbody td, thead th{border-right:1px solid #e2e8f0}
+  tbody td{padding:10px 8px;vertical-align:top;font-size:13px}
+  tbody tr:last-child td{border-bottom-left-radius:14px;border-bottom-right-radius:14px}
+  tbody tr td:first-child{font-weight:700;color:#0b3b62}
+  tbody tr:nth-child(1){background:var(--row1)}
+  tbody tr:nth-child(2){background:var(--row2)}
+  tbody tr:nth-child(3){background:var(--row3)}
+  tbody tr:nth-child(4){background:var(--row4)}
+  tbody tr:nth-child(5){background:var(--row5)}
+  .watermark{position:fixed;inset:0;pointer-events:none;opacity:.08;background:radial-gradient(1200px 600px at -10% 20%, #60a5fa 0, transparent 55%),
+                                 radial-gradient(800px 500px at 120% 10%, #a78bfa 0, transparent 60%),
+                                 radial-gradient(1000px 600px at 50% 120%, #f59e0b 0, transparent 60%);} 
+  @media print{
+    body{background:white}
+    .wrap{box-shadow:none;margin:0;max-width:none}
+    .toolbar{display:none}
+    thead th{box-shadow:none}
+  }
+</style>
+</head>
+<body>
+<div class="watermark" aria-hidden="true"></div>
+<div class="wrap">
+  <h1>B.Tech (AE, BM, BT) — Semester I Timetable (Section C)</h1>
+  <h2>With Faculty Names — Anand Mohan Kumar</h2>
+  <div class="toolbar">
+    <button onclick="window.print()">Print / Save as PDF</button>
+    <button class="secondary" onclick="copyText()">Copy as Plain Text</button>
+  </div>  <div class="table-wrap">
+    <table aria-label="Semester timetable">
+      <thead>
+        <tr>
+          <th style="width:10%">Days</th>
+          <th>9:00–10:00 AM</th>
+          <th>10:00–11:00 AM</th>
+          <th>11:00–12:00 PM</th>
+          <th>12:00–01:00 PM</th>
+          <th>01:00–02:00 PM</th>
+          <th>02:00–03:00 PM</th>
+          <th>03:00–04:00 PM</th>
+          <th>04:00–05:00 PM</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>MONDAY</td>
+          <td>Dr. Evgeniya Zharikova</td>
+          <td>Ms. Shikha Choudhary</td>
+          <td>Ms. Akriti (C2), Dr. Aniket Kumar (C1)</td>
+          <td></td>
+          <td></td>
+          <td>Dr. Jyoti Sharma</td>
+          <td>Dr. Hari Om Sharma</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>TUESDAY</td>
+          <td>Ms. Shikha Choudhary</td>
+          <td>Dr. Hari Om Sharma</td>
+          <td>Dr. Evgeniya Zharikova</td>
+          <td>Dr. Aniket Kumar</td>
+          <td></td>
+          <td>Ms. Shikha Choudhary (C1), Dr. Aniket Kumar (C2)</td>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>WEDNESDAY</td>
+          <td>Dr. Aniket Kumar</td>
+          <td>Dr. Hari Om Sharma</td>
+          <td>Dr. Jyoti Sharma</td>
+          <td>Ms. Shikha Choudhary</td>
+          <td></td>
+          <td>Dr. Evgeniya Zharikova</td>
+          <td>Dr. J. Mahato / Dr. Lomas Tomar (C1)</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>THURSDAY</td>
+          <td>Dr. Hari Om Sharma</td>
+          <td>Dr. Jyoti Sharma</td>
+          <td>Ms. Akriti (C1), Mr. Jitendra J. (C2)</td>
+          <td></td>
+          <td></td>
+          <td>Ms. Shikha Choudhary</td>
+          <td>Dr. Aniket Kumar</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>FRIDAY</td>
+          <td>Dr. Aniket Kumar</td>
+          <td>Dr. Jyoti Sharma</td>
+          <td>Ms. Shikha Choudhary (C2), Mr. Jitendra J. (C1)</td>
+          <td></td>
+          <td></td>
+          <td>Dr. Hari Om Sharma</td>
+          <td>Dr. J. Mahato / Dr. Lomas Tomar (C2)</td>
+          <td></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>  <p class="note"><strong>Note:</strong> C1 = Roll 1–45, C2 = Roll 46–90.</p>
+</div>
+<script>
+  function copyText(){
+    const rows = [
+      ["Days","9:00–10:00","10:00–11:00","11:00–12:00","12:00–01:00","01:00–02:00","02:00–03:00","03:00–04:00","04:00–05:00"],
+      ["MONDAY","Dr. Evgeniya Zharikova","Ms. Shikha Choudhary","Ms. Akriti (C2), Dr. Aniket Kumar (C1)","","","Dr. Jyoti Sharma","Dr. Hari Om Sharma",""],
+      ["TUESDAY","Ms. Shikha Choudhary","Dr. Hari Om Sharma","Dr. Evgeniya Zharikova","Dr. Aniket Kumar","","Ms. Shikha Choudhary (C1), Dr. Aniket Kumar (C2)","",""],
+      ["WEDNESDAY","Dr. Aniket Kumar","Dr. Hari Om Sharma","Dr. Jyoti Sharma","Ms. Shikha Choudhary","","Dr. Evgeniya Zharikova","Dr. J. Mahato / Dr. Lomas Tomar (C1)",""],
+      ["THURSDAY","Dr. Hari Om Sharma","Dr. Jyoti Sharma","Ms. Akriti (C1), Mr. Jitendra J. (C2)","","","Ms. Shikha Choudhary","Dr. Aniket Kumar",""],
+      ["FRIDAY","Dr. Aniket Kumar","Dr. Jyoti Sharma","Ms. Shikha Choudhary (C2), Mr. Jitendra J. (C1)","","","Dr. Hari Om Sharma","Dr. J. Mahato / Dr. Lomas Tomar (C2)",""]
+    ];
+    const lines = rows.map(r=>r.join("\t")).join("\n");
+    navigator.clipboard.writeText(lines).then(()=>{
+      alert("Copied! Paste anywhere (WhatsApp, Notes, Word, etc.)");
+    },()=>{
+      alert("Copy failed. Long-press to select & copy manually.");
+    });
+  }
+</script>
+</body>
+</html>
